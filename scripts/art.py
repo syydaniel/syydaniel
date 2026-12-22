@@ -507,18 +507,18 @@ def banner(repo, name, line, motif, c, where):
 
 GROUPS = ["写稿和声音", "画面", "音乐和卡点", "整条流程"]
 CARDS = [
-    ("renwei", "人味", "帮你把口播稿里的 AI 腔改掉", m_renwei),
-    ("kaikou", "开口", "用克隆的声音配旁白，从录音到后期", m_kaikou),
-    ("shaguokelong-qwen-tts", "声音克隆傻瓜包", "双击安装，在网页上克隆自己的声音", m_shaguo),
-    ("kazi", "卡字", "做讲解动画，动作对上旁白的字", m_kazi),
+    ("renwei", "人味", "把口播稿里的 AI 腔改掉", m_renwei),
+    ("kaikou", "开口", "用自己的克隆声音配旁白", m_kaikou),
+    ("shaguokelong-qwen-tts", "声音克隆傻瓜包", "双击安装，在网页里克隆自己的声音", m_shaguo),
+    ("kazi", "卡字", "旁白念到哪个字，动画就动到哪", m_kazi),
     ("zhenshi-kaiguan", "真实感开关", "用代码渲染写实的 3D 画面", m_zhenshi),
-    ("xiaoka", "小卡", "three.js 做的小机器人，打开网页就能玩", m_xiaoka),
-    ("qufeng-huanyou", "曲风环游", "把一段旋律改成八个国家的风格", m_qufeng),
-    ("dilixian-zuoqu", "地理线作曲", "用一条纬线上的海拔写曲子，再做成 MV", m_dilixian),
-    ("face-aligned-montage", "人脸对齐快剪", "按音乐节拍剪人脸，眼睛位置不动", m_face),
-    ("taowa", "套娃", "做介绍 AI skill 的视频，从选题到发布包", m_taowa),
-    ("juzu", "剧组", "做 B 站长视频，从写稿到达芬奇出片", m_juzu),
-    ("duihua-bian-jineng", "对话变技能", "把一段对话整理成能反复用的 skill", m_duihua),
+    ("xiaoka", "小卡", "three.js 做的小机器人，可以打开玩", m_xiaoka),
+    ("qufeng-huanyou", "曲风环游", "一段旋律，改成八个国家的版本", m_qufeng),
+    ("dilixian-zuoqu", "地理线作曲", "把一条纬线上的海拔写成曲子", m_dilixian),
+    ("face-aligned-montage", "人脸对齐快剪", "几百张脸按节拍剪，眼睛位置不动", m_face),
+    ("taowa", "套娃", "做一条视频，介绍某个 AI skill", m_taowa),
+    ("juzu", "剧组", "做 B 站十几分钟的长视频", m_juzu),
+    ("duihua-bian-jineng", "对话变技能", "把改过很多遍的对话存成 skill", m_duihua),
 ]
 
 

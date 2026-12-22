@@ -9,9 +9,9 @@
 <a href="https://syydaniel.github.io/awesome-code-animation/"><b>代码画风图鉴</b></a>
 </p>
 
-I do environmental modelling. I finished my MSc at Wageningen University & Research in 2026, and a PhD is next. On the side I make films with code, and publish the tools I build along the way.
+I work on environmental modelling. I finished my MSc at Wageningen in 2026 and will start a PhD next. I also make videos with code, and most of the tools here were written for those videos.
 
-我做环境建模，2026 年硕士毕业于瓦赫宁根大学，接下来读博士。平时用代码做视频，做的时候写出来的工具都放在这里。
+我是做环境建模的，2026 年在瓦赫宁根读完硕士，接下来读博。平时也用代码做视频，这里的工具大多是做视频的时候写的。
 
 <br>
 
@@ -19,11 +19,11 @@ I do environmental modelling. I finished my MSc at Wageningen University & Resea
 <a href="https://github.com/syydaniel/awesome-code-animation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/awesome-code-animation-dark.svg"><img src="assets/awesome-code-animation-light.svg" width="100%" alt="代码画风图鉴：用代码做动画的开源工具，按 38 种画风整理"></picture></a>
 </p>
 
-用代码做动画、做 MV 的开源工具，按 38 种画风整理。只把还在更新的好项目放在前面，停更的放进归档，每周自动刷新。[看图挑画风 →](https://syydaniel.github.io/awesome-code-animation/)
+能用代码做动画和 MV 的开源项目，我收集了一份，按 38 种画风分好了。数据每周自动更新一次，超过一年没动静的会挪到归档里。[打开看看](https://syydaniel.github.io/awesome-code-animation/)
 
 ## 做视频用的 skill
 
-给 Claude Code 这类 AI 编程助手用的，装上以后用平常说话的方式就能叫它做事。拿不准用哪个，看[怎么选](https://github.com/syydaniel/skills#怎么选)。
+给 Claude Code 这类 AI 编程助手用的，装上以后直接说你想做什么就可以。如果不知道该用哪个，可以看看[怎么选](https://github.com/syydaniel/skills#怎么选)。
 
 ### 写稿和声音
 
@@ -59,23 +59,23 @@ I do environmental modelling. I finished my MSc at Wageningen University & Resea
 
 ## 片子是怎么做出来的
 
-源码、参数和做法都在仓库里，想照着做一遍也可以。
+这几个片子的源码和做法都公开了，想照着做一遍也可以。
 
 | 片子 | 是什么 | 看片 |
 | --- | --- | --- |
-| [活的版画](https://github.com/syydaniel/zafu68-living-woodblock) | 浙江农林大学 68 周年宣传片，老照片重绘成会动的江南木刻 | [B 站](https://www.bilibili.com/video/BV1CTHL6uEky/) |
+| [活的版画](https://github.com/syydaniel/zafu68-living-woodblock) | 浙江农林大学 68 周年宣传片，把老照片画成了会动的木刻版画 | [B 站](https://www.bilibili.com/video/BV1CTHL6uEky/) |
 | [奶蛙·彼岸](https://github.com/syydaniel/naiwa-beyond) | 8 分 27 秒的 3D 动画短片，有[可交互的制作图解](https://syydaniel.github.io/naiwa-beyond/) | [B 站](https://www.bilibili.com/video/BV15cn664EJQ/) |
-| [中秋·水墨山水](https://github.com/syydaniel/midautumn-shanshui) | 30 秒竖屏动画，整幅水墨山水由一个着色器算出来 | [下载](https://github.com/syydaniel/midautumn-shanshui/releases/latest) |
-| [别Cue我](https://github.com/syydaniel/biecuewo) | 国庆假期谁的消息都不回的手机小游戏，附宣传短片的做法 | [下载](https://github.com/syydaniel/biecuewo/releases/latest) |
+| [中秋·水墨山水](https://github.com/syydaniel/midautumn-shanshui) | 30 秒的竖屏动画，整幅山水是一个着色器算出来的 | [下载](https://github.com/syydaniel/midautumn-shanshui/releases/latest) |
+| [别Cue我](https://github.com/syydaniel/biecuewo) | 手机小游戏，国庆假期谁的消息都不回，宣传短片的做法也在里面 | [下载](https://github.com/syydaniel/biecuewo/releases/latest) |
 
 ## 小工具和研究
 
 | 项目 | 是什么 |
 | --- | --- |
-| [坨坨](https://github.com/syydaniel/tuotuo) | 把网络热词当真的 Mac 桌宠 |
-| [糖豆](https://github.com/syydaniel/tangdou) | 养在 Mac 桌面上的一家果蝇，行为来自真实的神经连接图 |
-| [Nya 猫语](https://github.com/syydaniel/nyalang) | 一门造出来的猫的语言：词汇、语法和一套猫形字体 |
+| [坨坨](https://github.com/syydaniel/tuotuo) | Mac 桌宠，会把网络热词当真 |
+| [糖豆](https://github.com/syydaniel/tangdou) | 养在 Mac 桌面上的一家果蝇，主果蝇的神经回路来自真实的连接图 |
+| [Nya 猫语](https://github.com/syydaniel/nyalang) | 我造的一门猫的语言，有词汇和语法，还有一套长得像猫的字体 |
 | [minimax-h3-studio](https://github.com/syydaniel/minimax-h3-studio) | 在 Apple 芯片的 Mac 上本地跑 MiniMax-H3 视频生成 |
-| [microplastic-water-thesis-code](https://github.com/syydaniel/microplastic-water-thesis-code) | 硕士论文的代码和作图数据，研究河流里的微塑料 |
+| [microplastic-water-thesis-code](https://github.com/syydaniel/microplastic-water-thesis-code) | 我硕士论文的代码和作图数据，讲的是河流里的微塑料 |
 
 <sub>主视觉里的地形是北纬 30° 一圈的真实海拔，音符来自用它写成的曲子，[做法在这里](https://github.com/syydaniel/dilixian-zuoqu)。海拔数据：Copernicus DEM GLO-90，© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018，provided under COPERNICUS by the European Union and ESA; all rights reserved。海底深度：AWS Terrain Tiles。</sub>
